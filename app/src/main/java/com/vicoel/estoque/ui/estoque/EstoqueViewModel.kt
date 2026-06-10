@@ -1,8 +1,10 @@
-package com.vicoel.estoquecomida.ui.estoque
+package com.vicoel.estoque.ui.estoque
 
 import androidx.compose.runtime.mutableStateListOf
 import androidx.lifecycle.ViewModel
+import androidx.room.Entity
 
+@Entity
 data class Produto(
     val nome: String,
     val quantidade: Int

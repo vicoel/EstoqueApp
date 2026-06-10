@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida.data.local
+package com.vicoel.estoque.data.local
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

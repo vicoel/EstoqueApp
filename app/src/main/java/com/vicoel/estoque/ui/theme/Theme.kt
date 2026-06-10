@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida.ui.theme
+package com.vicoel.estoque.ui.theme
 
 import android.os.Build
 import androidx.compose.foundation.isSystemInDarkTheme

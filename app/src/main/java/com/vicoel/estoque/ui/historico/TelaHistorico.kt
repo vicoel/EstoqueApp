@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida.ui.historico
+package com.vicoel.estoque.ui.historico
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*

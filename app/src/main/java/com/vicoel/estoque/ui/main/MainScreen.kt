@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida.ui.main
+package com.vicoel.estoque.ui.main
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*

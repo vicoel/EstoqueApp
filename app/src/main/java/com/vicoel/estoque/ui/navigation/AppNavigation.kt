@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida.ui.navigation
+package com.vicoel.estoque.ui.navigation
 
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.remember

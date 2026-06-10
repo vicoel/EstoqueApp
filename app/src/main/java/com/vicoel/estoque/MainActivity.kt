@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida
+package com.vicoel.estoque
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity

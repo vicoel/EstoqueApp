@@ -1,11 +1,11 @@
-package com.vicoel.estoquecomida.ui.entrada
+package com.vicoel.estoque.ui.entrada
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import com.vicoel.estoquecomida.ui.estoque.EstoqueViewModel
+import com.vicoel.estoque.ui.estoque.EstoqueViewModel
 
 @Composable
 fun TelaEntrada(onVoltar: () -> Unit, viewModel: EstoqueViewModel) {

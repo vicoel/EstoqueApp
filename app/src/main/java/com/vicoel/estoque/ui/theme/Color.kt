@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida.ui.theme
+package com.vicoel.estoque.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

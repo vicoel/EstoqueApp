@@ -1,4 +1,4 @@
-package com.vicoel.estoquecomida.ui.estoque
+package com.vicoel.estoque.ui.estoque
 
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
